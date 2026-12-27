@@ -1,0 +1,22 @@
+name: f2_layout
+description: "Lab F2 - Bố cục giao diện Flutter: màn hình đăng nhập Cổng thực hành LTDD, bố cục thích ứng 1 cột / 2 cột và chế độ tối."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/banner_bg.png
